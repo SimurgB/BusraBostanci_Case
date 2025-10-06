@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Insider Automation Suite" parallel="false">
+    <parameter name="browser" value="chrome"/>
+    <test name="Insider Tests">
+        <classes>
+            <class name="com.insider.test.automation.tests.CareersTest"/>
+        </classes>
+    </test>
+</suite>
